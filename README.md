@@ -1,4 +1,4 @@
-Rapport de l'Atelier : Application Distribuée JEE
+# Rapport de l'Atelier : Application Distribuée JEE
 Mise en place d'une application distribuée EJB, JPA et Servlet/JSP
 
 Université Abdelmalek Essaadi
@@ -16,7 +16,7 @@ Réalisé par : JUNAID UTHMAN
 
 Application web 3‑tiers basée sur Jakarta EE (EJB, JPA, Servlets/JSP) pour gérer CRUD des étudiants, modules et notes.
 
-Objectif de l'atelier
+# Objectif de l'atelier
 
 Créer une application distribuée 3‑tiers :
 
@@ -42,7 +42,7 @@ Persistance : Jakarta Persistence (JPA) / Hibernate
 
 Présentation : Servlets & JSP avec JSTL
 
-Architecture du projet
+# Architecture du projet
 
 Structure Maven multi-modules :
 
@@ -54,7 +54,7 @@ projet-web : Frontend (Servlets, JSP) dépendant du module EJB
 
 Le module web utilise les EJB via @Remote / @EJB.
 
-Prérequis de configuration
+# Prérequis de configuration
 Base de données MySQL
 
 Créer la base et les tables :
@@ -130,7 +130,7 @@ Exemple minimal :
     </properties>
 </persistence-unit>
 
-Déploiement et exécution
+# Déploiement et exécution
 Via IntelliJ + WildFly
 
 Ajouter WildFly local dans Run/Debug Configurations...
@@ -149,9 +149,9 @@ http://localhost:8080/projet-web/suivies
 
 Via Maven
 mvn clean package
-# Déployer le WAR généré dans target/ sur WildFly
+Déployer le WAR généré dans target/ sur WildFly
 
-Structure du projet
+# Structure du projet
 master/
 ├─ projet-ejb/
 │  └─ src/main/java/com/fstt/demo/ejb
@@ -159,6 +159,6 @@ master/
 │  └─ src/main/webapp
 └─ docs/
 
-Résultats
+# Résultats
 
 Interface fonctionnelle pour gérer les étudiants, modules et notes (CRUD). L’application est prête à être utilisée et testée.
